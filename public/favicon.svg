@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect
+    width="64"
+    height="64"
+    rx="16"
+    fill="#08080c"
+  />
+
+  <!-- N -->
+  <path
+    d="M15 48V16H23L41 37V16H49V48H41L23 27V48H15Z"
+    fill="url(#purple)"
+  />
+
+  <!-- Accent dot -->
+  <circle
+    cx="53"
+    cy="50"
+    r="3.5"
+    fill="#c4b5fd"
+  />
+
+</svg>
